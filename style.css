@@ -113,9 +113,15 @@ box-shadow: 6px 8px 14px 2px rgba(0,0,0,0.44);
     width: 350px;
     border-radius: 5px;
     padding: 10px;
-    border: 1px solid rgba(0, 0, 0, 0.24);
+    border: 1px solid rgba(238, 229, 229, 0.548);
     font-family: "Jujutsu Kaisen";
+    color: white;
+    background-color: transparent;
     
+}
+
+.sign-up-form input::placeholder {
+    color: white;
 }
   
 
